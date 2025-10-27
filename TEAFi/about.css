@@ -1,0 +1,58 @@
+
+
+.about-container {
+  text-align: center;
+  background-image:Url(tea.jpg);
+  padding: 30px;
+  border-radius: 10px;
+  
+}
+ h1 {
+  text-align: center;
+  color: #8fe1f4;
+}
+
+details {
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+summary {
+  font-weight: bold;
+  font-size: 1.1em;
+  cursor: pointer;
+  color: #333;
+}
+
+details[open] summary {
+  color: green;
+}
+
+ul{
+  list-style: none;
+}
+
+.about-container blockquote {
+  margin:0;
+  color: #076c18;
+  font-style: italic;
+  font-size: 18px;
+}
+footer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.back-link {
+    text-align: center;
+    color: #8B4513; 
+    font-size: 25px;
+}
+
+.back-link:hover {
+    color:#030c05;
+}

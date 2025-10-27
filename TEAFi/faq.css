@@ -1,0 +1,102 @@
+
+.container {
+  max-width: 800px;
+ margin:40px auto;
+  background: rgb(201, 254, 202);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color:#8B4513;
+  margin-bottom: 30px;
+}
+
+
+ p {
+  text-align: center;
+  margin-top: 10px;
+  color: #8B4513;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+/* FAQ container styling */
+.faq {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 10px;
+  font-family: Arial, sans-serif;
+}
+
+.faq details {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+.faq details:hover {
+  background-color: #f9cdcd;
+}
+
+.faq summary {
+  font-weight: bold;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+
+.form {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.form label {
+  text-align: center;
+  margin-top: 15px auto;
+ font-weight: bold;
+  font-size: 24px;
+}
+.form textarea {
+  width: 100%;
+  padding: 10px;
+  border: solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.form button {
+  margin-top: 5px;
+  padding: 15px;
+  background-color: #8B4513;
+  color: white;
+  border:none;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.form button:hover {
+  background-color: #238a03;
+}
+
+footer {
+  margin-top:1px;
+  text-align: center;
+
+}
+
+.back-link {
+    text-align: center;
+    color: #8B4513;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color:#030c05;
+}

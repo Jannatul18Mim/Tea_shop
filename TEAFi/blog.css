@@ -1,0 +1,85 @@
+
+
+.container {
+  text-align: center;
+  max-width: 800px;
+  margin: 40px auto;
+  background: rgb(201, 254, 202);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.container h1 {
+  color: #8B4513;
+}
+
+p {
+  color: #444;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+.blog-post {
+  text-align: left;
+  padding: 20px;
+  margin: 10px 0;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.blog-post h2 {
+  color: #8B4513;
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.form {
+  max-width: 800px;
+  margin: 40px auto;
+  text-align: center;
+}
+.form label{
+color:#8B4513;
+}
+
+
+
+.form textarea {
+  width: 100%;
+  font-size: 15px;
+  padding: 20px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form button {
+  padding: 10px;
+  background-color: #8B4513;
+  color: #eee;
+  font-size: 24px;
+  border-radius: 6px;
+  border-style: none;
+  font-weight: bold;
+}
+
+.form button:hover {
+  cursor: pointer;
+  background-color: green;
+}
+
+footer {
+  font-size: 24px;
+  text-align: center;
+}
+
+.back-link {
+  color: #8B4513;
+  font-weight: bold;
+  margin-top: 10px;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #030c05;
+}

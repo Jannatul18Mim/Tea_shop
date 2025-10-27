@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+}
+.form-container {
+    max-width: 400px;
+    margin: 100px auto;
+    padding: 20px;
+    background:rgb(201, 254, 202);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+button{
+    background-color: rgb(176, 214, 239);
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+.message {
+    color: green;
+}
